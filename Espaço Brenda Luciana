@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massoterapia & Bem-Estar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #6abfa5;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #6abfa5;
+        }
+
+        .servicos {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .cta {
+            display: block;
+            background: #6abfa5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Massoterapia & Relaxamento</h1>
+    <p>Bem-estar, alívio da dor e equilíbrio para seu corpo e mente.</p>
+</header>
+
+<section>
+    <h2>Serviços</h2>
+    <div class="servicos">
+        <div class="box">
+            <h3>Massagem Relaxante</h3>
+            <p>Alivia tensões, reduz estresse e proporciona bem-estar imediato.</p>
+        </div>
+
+        <div class="box">
+            <h3>Massagem Terapêutica</h3>
+            <p>Focada em dores musculares, pontos de tensão e recuperação física.</p>
+        </div>
+
+        <div class="box">
+            <h3>Drenagem Linfática</h3>
+            <p>Reduz inchaços, melhora circulação e modela o corpo.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Sobre Mim</h2>
+    <p>Sou massoterapeuta certificada, especializada em técnicas de relaxamento e terapias manuais. 
+       Meu objetivo é proporcionar equilíbrio, saúde e tranquilidade para cada cliente.</p>
+</section>
+
+<section>
+    <h2>Agende sua sessão</h2>
+    <p>Atendimento com hora marcada. Clique abaixo e fale diretamente comigo no WhatsApp.</p>
+
+    <a class="cta" href="https://wa.me/5599999999999" target="_blank">Agendar no WhatsApp</a>
+</section>
+
+<footer style="background:#6abfa5;color:white;text-align:center;padding:10px;">
+    © 2025 Massoterapia & Bem-Estar — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
